@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SimpleMvcApp.Tests/SimpleMvcApp.Tests.csproj" Id="fc98bc4b-327c-4687-b179-62c77e0f9c23" />
+  <Project Path="SimpleMvcApp/SimpleMvcApp.csproj" />
+</Solution>

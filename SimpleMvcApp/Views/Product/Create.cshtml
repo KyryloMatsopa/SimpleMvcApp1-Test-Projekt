@@ -1,0 +1,16 @@
+﻿@model SimpleMvcApp.Models.Product
+
+<h2>Додати новий продукт</h2>
+<form asp-action="Create" method="post">
+    <div>
+        <label for="Name">Назва</label>
+        <input type="text" name="Name" id="Name" />
+    </div>
+    <div>
+        <label for="Price">Ціна</label>
+        <input type="text" name="Price" id="Price" />
+    </div>
+    <div>
+        <button type="submit">Додати</button>
+    </div>
+</form>
